@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+
+    @font-face {
+      font-family: "Figtree";
+      src: url(assets/fonts/Figtree-VariableFont_wght.ttf);
+    }
+    *{margin: 0;  padding: 0;  box-sizing: border-box;  font-family: "Figtree";}
+    body{width: 100%;  height: 100vh;  background-color: hsl(47, 88%, 63%);  display: flex;  align-items: center;  justify-content: center;  flex-direction: column;}
+    .card{height: fit-content;  background-color: hsl(0, 0%, 100%);  border: 1px solid #000;  box-shadow: 7px 7px 0 #000;  border-radius: 12px;  text-align: center;  padding: 20px;  overflow: hidden;}
+    img{width: 100%;  object-fit: contain;  border-radius: 12px;}
+    .text{width: 100%;  height: fit-content;  display: flex;  flex-direction: column;  gap: 10px;  text-align: left;  margin-top: 10px;}
+    .text .sub{  width: fit-content;  padding: 6px 10px;  background-color: hsl(47, 88%, 63%);  color:hsl(0, 0%, 7%);  font-size: 14px;  font-weight: 700;  border-radius: 4px;}
+    .text .date{font-weight: 600;  font-size: 14px;  color:hsl(0, 0%, 7%);}
+    .text .title{color:hsl(0, 0%, 7%);  font-size: 25px;}
+    .text .paragraph{color: hsl(0, 0%, 42%);  font-size: 16px;  line-height: 22.4px;}
+
+    .profile{width: 100%;  display: flex;  align-items: center;  gap: 10px;  margin-top: 15px;}
+    .profile .avtar-img{width: 30px;  height: 30px;  object-fit: contain;}
+    .profile .avatar-name{font-weight: 800;  font-size: 14px;  color:hsl(0, 0%, 7%);}
+    .attribution { font-size: 0.6875rem; text-align: center; margin-top: 5%;}
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+    @media (min-width: 376px){
+      .cards{width: 28%;}
+    }
+    @media (max-width: 375px){
+      .cards{width: 90%;}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="assets/images/illustration-article.svg" alt="illustration-article">
+
+    <div class="text">
+      <p class="sub">Learning</p>
+      <p class="date">Published 21 Dec 2023</p>
+      <h1 class="title">HTML & CSS foundations</h1>
+      <p class="paragraph">These languages are the backbone of every website, defining structure, content, and presentation.</p>
+    </div>
+
+    <div class="profile"><img src="assets/images/image-avatar.webp" alt="avatar" class="avtar-img"><p class="avatar-name">Greg Hooper</p></div>
+    
+  </div>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="https://github.com/Omar-525">Omar Ahmed</a>.
+  </footer>
+</body>
+</html>
